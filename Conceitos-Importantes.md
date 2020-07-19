@@ -16,7 +16,7 @@
 
 O **Tipo de Evento** consiste apenas na classificação de um **Evento**.
 
-### Evento
+### 📅 Evento
 
 É a combinação de um **Tipo de Evento** com uma data. Ou seja:
 
@@ -25,6 +25,6 @@ O **Tipo de Evento** consiste apenas na classificação de um **Evento**.
 
 É em um **Evento** que são registradas as **Presenças**.
 
-### Presença
+### 🙋‍♀️ Presença
 
 Registra a presença de uma **Pessoa** em um determinado **Evento**.
