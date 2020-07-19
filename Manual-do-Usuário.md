@@ -21,7 +21,9 @@ Veja https://github.com/emilnakao/suzu3/wiki/Conceitos-Importantes
 
 2️⃣ Feito o download, clique duas vezes no arquivo para instalar.
 
-3️⃣ 
+
+
+
 
 
 
