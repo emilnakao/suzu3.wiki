@@ -44,6 +44,7 @@ Registra a presença de uma **Pessoa** em um determinado **Evento**.
 Você pode fazer o download da última versão em https://github.com/emilnakao/suzu3/releases .
 
 | Sistema | Arquivo que deve ser baixado |
+|---------|------------------------------|
 | Windows | O que termina com **.exe**. Exemplo: SUZU-3-Setup-0.1.7-0.exe |
 | Mac     | O que termina com **.dmg**. Exemplo: SUZU-3-0.1.7-0.dmg       |
 
